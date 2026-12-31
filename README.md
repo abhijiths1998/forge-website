@@ -8,5 +8,5 @@ and JavaScript, no build step. To see it: `npx serve .`
 - Pictures: real screens of Forge 2.1 with sample files; icons from the apps
 - Motion stops for visitors whose system asks for less of it
 
-Hosted on Vercel at https://forgeos.page. The branch `gh-pages` only sends visitors of the
+Hosted on Vercel at https://forgeos.page; a push to `main` publishes it. The branch `gh-pages` only sends visitors of the
 old address, forgeworks.work.gd, there.
