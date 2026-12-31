@@ -1,6 +1,9 @@
 # Forge OS website
 
-The website of [Forge OS](https://github.com/abhijiths1998/forge-os).
+The website of [Forge OS](https://github.com/abhijiths1998/forge-os): plain HTML, CSS
+and JavaScript, no build step. To see it: `npx serve .`
 
-Nothing is built yet. The system itself, its releases and its roadmap are in
-the `forge-os` repository.
+- `index.html` the text, `style.css` the look, `site.js` the lake, themes and tabs
+- Colours: the Forge 2.1 feature book; themes named after Forge's own
+- Pictures: real screens of Forge 2.1 with sample files; icons from the apps
+- Motion stops for visitors whose system asks for less of it

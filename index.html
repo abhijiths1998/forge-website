@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Forge OS</title>
+<meta name="claude:search" content="The home page of Forge OS, a Linux desktop system with its own apps. Visitors change the time of day over an animated lake, try a few spoken-style requests, switch between Forge's themes, and read about the office suite, assistant, games and updates. Dark navy with an orange accent. A product landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Forge OS is a Linux system with its own desktop and its own apps: office, notes, games and an assistant that runs on your computer.">
+<meta property="og:title" content="Forge OS">
+<meta property="og:description" content="A calm desktop with its own apps, and an assistant that stays on your computer.">
+<meta property="og:image" content="img/share.jpg">
+<meta name="theme-color" content="#12172b">
+<link rel="icon" href="img/logo.svg">
+<link rel="preload" href="img/PlusJakartaSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-time="dusk">
+<a class="skip" href="#main">Skip to the content</a>
+<header>
+  <a class="brand" href="#top"><img src="img/logo.svg" alt="" width="36" height="36">Forge OS</a>
+  <nav aria-label="Main"><a href="#desktop">Desktop</a><a href="#look">Themes</a><a href="#office">Office</a><a href="#assistant">Assistant</a><a href="#games">Games</a><a href="#apps">Apps</a></nav>
+  <a class="btn small" href="#get">Get Forge</a>
+</header>
+
+<section class="hero" id="top">
+  <div class="sky" aria-hidden="true"><i class="dawn"></i><i class="day"></i><i class="dusk"></i><i class="night"></i><canvas id="water"></canvas></div>
+  <div class="intro">
+    <h1>Your whole computer, in one calm look</h1>
+    <p>Forge OS is a Linux system with its own desktop and its own apps, made to belong together.</p>
+    <p class="row"><a class="btn" href="#desktop">Look around</a><a class="btn ghost" href="#get">Get Forge</a></p>
+  </div>
+  <div class="times" role="group" aria-label="Time of day"><button data-t="dawn">Dawn</button><button data-t="day">Day</button><button data-t="dusk">Dusk</button><button data-t="night">Night</button></div>
+</section>
+
+<main id="main">
+<section class="wrap" id="desktop">
+  <div class="head"><h2>Nothing to memorise</h2><p>Everything a key does, a button does too. Pick one to see it.</p></div>
+  <div class="tabs" role="group" aria-label="Parts of the desktop" data-tabs="desk"><button data-i="0">Start menu</button><button data-i="1">All apps</button><button data-i="2">Search</button></div>
+  <div class="stage wide" id="desk">
+    <figure><img src="img/start-menu.webp" width="1600" height="900" alt="The start menu over a lake at dusk: pinned apps, recent files and power buttons"><figcaption>Click the logo: pinned apps, recent files and the power buttons.</figcaption></figure>
+    <figure><img src="img/app-launcher.webp" width="1600" height="900" loading="lazy" alt="Every app on one screen"><figcaption>Press <kbd>Super</kbd>: every app on one screen. Type to filter.</figcaption></figure>
+    <figure class="tall"><img src="img/search.webp" width="678" height="588" loading="lazy" alt="The search box with a list of results"><figcaption><kbd>Super</kbd> <kbd>Space</kbd>: apps, files, sums, and the text inside your documents.</figcaption></figure>
+  </div>
+</section>
+
+<section class="valley" aria-labelledby="vh">
+  <img src="img/valley.webp" width="1600" height="815" loading="lazy" alt="Still Valley on the Forge desktop: a lake, a red-roofed house and a sailing boat at sunrise">
+  <div class="wrap"><h2 id="vh">A wallpaper under your own sky</h2><p>In Still Valley the sun and moon stand where they really are in your time zone, worked out without the internet. It rests while you play and when the battery is low.</p></div>
+</section>
+
+<section class="wrap" id="look">
+  <div class="head"><h2>Pick a look, and everything follows</h2><p>These are themes that come with Forge. Choose one and this page changes too, as the desktop, the apps and the terminal do.</p></div>
+  <div class="look"><div class="themes" id="themes" role="group" aria-label="Themes"></div>
+  <figure><img src="img/patina.webp" width="1120" height="784" loading="lazy" alt="Patina, the app for themes and wallpapers"><figcaption>Patina: light or dark, accent colour, glass, corners and motion.</figcaption></figure></div>
+</section>
+
+<section class="wrap" id="office">
+  <div class="head"><h2>Foundry opens your Office files</h2><p>Documents, sheets and slides, saved as Word, Excel and PowerPoint files. It tells you before it saves over something it can't keep.</p></div>
+  <div class="tabs" role="group" aria-label="Foundry's three parts" data-tabs="off"><button data-i="0">Documents</button><button data-i="1">Sheets</button><button data-i="2">Slides</button></div>
+  <div class="stage" id="off">
+    <figure><img src="img/typecast.webp" width="1278" height="819" loading="lazy" alt="A Word document open in Typecast"><figcaption>Typecast: tracked changes, contents, footnotes and mail merge.</figcaption></figure>
+    <figure><img src="img/lattice.webp" width="1284" height="822" loading="lazy" alt="A spreadsheet open in Lattice"><figcaption>Lattice: formulas, pivot tables, charts and conditional formatting.</figcaption></figure>
+    <figure><img src="img/showpiece.webp" width="1284" height="822" loading="lazy" alt="A presentation open in Showpiece"><figcaption>Showpiece: transitions, animations and a presenter view.</figcaption></figure>
+  </div>
+  <p class="fine">Very complex Microsoft files can still look different.</p>
+</section>
+
+<section class="ask" id="assistant"><div class="wrap two">
+  <div><h2>Ask in plain words</h2><p>Striker changes the desktop for you, shows what it did and can undo it. It works on your own computer: no account, and nothing is sent away.</p>
+    <form id="say"><label for="line">Try it on this page</label><div class="field"><input id="line" autocomplete="off" placeholder="make it night"><button class="btn small">Ask</button></div>
+    <div class="chips" id="chips"></div><p id="reply" role="status">This is a small imitation. The real one lives on the desktop.</p></form></div>
+  <figure><img src="img/striker.webp" width="424" height="920" loading="lazy" alt="Striker's panel, asking what should change"></figure>
+</div></section>
+
+<section class="wrap two games" id="games">
+  <figure><img src="img/cinder.webp" width="1120" height="720" loading="lazy" alt="Cinder, a shelf of small games"></figure>
+  <div><h2>Ready to play</h2><p>Firebrand puts Steam, Heroic, Lutris and your own games in one library, with a couch mode for the controller.</p><p>Cinder adds small games for a spare minute: 21 made for Forge, and three more from Arch.</p></div>
+</section>
+
+<section class="wrap" id="apps">
+  <div class="head"><h2>Apps that know each other</h2><p>Some are there from the start, others come with a group you tick in Welcome.</p></div>
+  <ul class="apps" id="grid"></ul>
+</section>
+
+<section class="wrap" id="safe">
+  <div class="head"><h2>Updates you can take back</h2></div>
+  <ol class="steps"><li><b>Checked</b>Every update is signed, and checked before it is installed.</li><li><b>One button</b>One password, then a bar with the step in plain words.</li><li><b>Its own way back</b>If the new version doesn't start, the old one returns by itself.</li><li><b>14 days</b>Changed your mind? Go back within two weeks.</li></ol>
+  <p class="fine">Going back needs a Btrfs disk with Forge's usual layout. The firewall is on from the start, and a weekly check looks for known security problems.</p>
+</section>
+</main>
+
+<section class="get" id="get"><div class="wrap">
+  <img src="img/logo.svg" alt="" width="84" height="84"><h2>Get Forge OS</h2>
+  <p>Already on Forge? Open Updates to get 2.1. The installer for new computers isn't public yet; it will be linked here.</p>
+  <p class="row"><a class="btn" href="https://github.com/abhijiths1998/forge-os/releases/latest">See what's in 2.1</a><a class="btn ghost" href="https://github.com/abhijiths1998/forge-os">Source on GitHub</a></p>
+</div></section>
+<footer class="wrap"><span>Forge OS, built on Arch Linux</span><span>All screens are from the real system, with sample files.</span></footer>
+<script src="site.js"></script>
+</body>
+</html>
