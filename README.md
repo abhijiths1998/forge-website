@@ -7,3 +7,5 @@ and JavaScript, no build step. To see it: `npx serve .`
 - Colours: the Forge 2.1 feature book; themes named after Forge's own
 - Pictures: real screens of Forge 2.1 with sample files; icons from the apps
 - Motion stops for visitors whose system asks for less of it
+
+Hosted on GitHub Pages at https://forgeworks.work.gd; a push to `main` updates it.
