@@ -1,0 +1,3 @@
+# date: 2026-12-29
+Faster updates: Forge's own packages are downloaded five at a time instead of one after another.
+Package channel: Forge packages are now signed for pacman too, in a channel called forge-os. Updates stays the safer way, because it keeps a way back.

@@ -10,3 +10,6 @@ and JavaScript, no build step. To see it: `npx serve .`
 
 Hosted on Vercel at https://forgeos.page; a push to `main` publishes it. The branch `gh-pages` only sends visitors of the
 old address, forgeworks.work.gd, there.
+
+What is new: put a release's notes in `releases/<version>.txt` and run `node tools/changelog.mjs`.
+`theme.js` holds the themes for both pages.
