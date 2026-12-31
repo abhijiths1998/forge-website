@@ -93,8 +93,17 @@
 
 <section class="get" id="get"><div class="wrap">
   <img src="img/logo.svg" alt="" width="84" height="84"><h2>Get Forge OS</h2>
-  <p>Already on Forge? Open Updates to get 2.1. The installer for new computers isn't public yet; it will be linked here.</p>
-  <p class="row"><a class="btn" href="changelog.html">See what's in 2.1</a><a class="btn ghost" href="https://github.com/abhijiths1998/forge-os">Source on GitHub</a></p>
+  <p>Forge OS 2.1 for new computers. Already on Forge? Open Updates instead.</p>
+  <p class="row"><a class="btn" href="https://sourceforge.net/projects/forgeos-linux/files/2.1/forge-os-2.1-2026.12.31-x86_64.iso/download">Download Forge OS 2.1</a><a class="btn ghost" href="changelog.html">See what's in 2.1</a></p>
+  <p class="fine">2.9 GB, from SourceForge. For 64-bit Intel and AMD computers with a 25 GB disk or bigger, or 60 GB free beside Windows.</p>
+  <ol class="howto">
+    <li><b>Back up your files.</b> Installing on a whole disk erases it.</li>
+    <li><b>Write the file to a USB stick</b> of 4 GB or more, with <a href="https://etcher.balena.io/">balenaEtcher</a> or <a href="https://rufus.ie/">Rufus</a> (choose DD mode). This erases the stick.</li>
+    <li><b>Turn off Secure Boot</b> in the computer's own settings, often F2, F10, F12 or Del while it starts.</li>
+    <li><b>Start from the stick.</b> Try Forge first, then open Install Forge OS.</li>
+  </ol>
+  <details class="sum"><summary>Check your download</summary><p>The file's SHA-256 should be</p><code>44d3dbe7186f234d49c90462045de077844b347a8bb539537a0948a9b00dfc9e</code><p>Windows: <kbd>certutil -hashfile FILE SHA256</kbd> &nbsp; Linux: <kbd>sha256sum FILE</kbd></p></details>
+  <p class="fine"><a href="https://github.com/abhijiths1998/forge-os">Source on GitHub</a></p>
 </div></section>
 <footer class="wrap"><span>Forge OS, built on Arch Linux. Free software under the <a href="https://github.com/abhijiths1998/forge-os/blob/master/LICENSE">GPL 3.0 or later</a>.</span><span><a href="changelog.html">What's new</a></span><span>All screens are from the real system, with sample files.</span></footer>
 <script src="theme.js"></script>
