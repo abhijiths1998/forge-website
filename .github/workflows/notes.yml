@@ -1,0 +1,29 @@
+# Once a day: takes the notes of the published Forge OS releases and, if they
+# changed, rebuilds the changelog. The push to main makes Vercel publish it.
+name: Release notes
+on:
+  schedule:
+    - cron: '23 3 * * *' # 08:53 in India
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: notes
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node tools/notes.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: node tools/changelog.mjs
+      - name: Publish if something changed
+        run: |
+          git add releases changelog.html
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git diff --cached --stat
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Changelog: the newest release notes'
+          git push
